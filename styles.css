@@ -152,17 +152,18 @@ body{
 .muted{ color: var(--muted); }
 .small{ font-size: 13px; }
 .tiny{ font-size: 12px; }
-.mt-8{ margin-top: 8px; }
+.mt-8{ margin-top: 15px; }
 .mt-16{ margin-top: 16px; }
 
 .tags{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.tag1{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .tags span{
   display: inline-block; padding: 6px 10px; border-radius: 999px;
   background: #161b21; border: 1px solid #27313a; color: #d7dde6; font-size: 13px;
 }
 .links-inline{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.link{ color: var(--accent); text-decoration: none; }
-.link:hover{ text-decoration: underline; }
+.link{ color: var(--accent); text-decoration: none;}
+.link:hover{ color: white; }
 
 /* Footer */
 .footer{ border-top: 1px solid var(--border); }
